@@ -478,6 +478,6 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting.
 
 **If this guide helped you, consider giving it a ⭐ — it helps others find it too.**
 
-Maintained by [Muhammad Arsalan](https://github.com/-khan-dev) &nbsp;•&nbsp; Open to contributions
+Maintained by [Alina Shah](https://github.com/AlinaShah-Dev) &nbsp;•&nbsp; Open to contributions
 
 </div>
